@@ -195,16 +195,25 @@
     },
     {
       "date": "2026-05-29",
+      "doneDate": "",
       "image": "img_mpuitq4h_43.jpg",
       "name": "メガネチェーン",
+      "expectedSales": 0,
       "rivalRakuten": [],
       "rivalAmazon": [],
       "rankingUrls": [
         "https://ranking.rakuten.co.jp/daily/509193/?l2-id=review_PC_il_rk_01"
       ],
+      "companyUrls": [],
       "freeNote": "男女比率　2:3",
+      "regInfo": null,
+      "mediaBlocks": [],
       "category": "new",
       "status": "arrived",
+      "rakutenStatus": "r_mrik2nos",
+      "yahooStatus": "y_mremf1lq",
+      "makeCount": "",
+      "rivalCount": "",
       "rakumart": [
         {
           "text": "2025071608355998-2147",
@@ -349,14 +358,7 @@
             }
           ]
         }
-      ],
-      "expectedSales": 0,
-      "companyUrls": [],
-      "doneDate": "",
-      "rakutenStatus": "r_mrik2nos",
-      "yahooStatus": "y_mremf1lq",
-      "makeCount": "",
-      "mediaBlocks": []
+      ]
     },
     {
       "date": "2026-05-28",
@@ -2396,7 +2398,7 @@
       "icon": "txt:★"
     }
   ],
-  "_savedAt": 1791347939841,
+  "_savedAt": 1798167160388,
   "rivalCounts": [
     {
       "id": "few",
