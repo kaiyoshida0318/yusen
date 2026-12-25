@@ -1088,6 +1088,7 @@
     },
     {
       "date": "2026-06-17",
+      "doneDate": "",
       "image": "https://shop.r10s.jp/umiwo/cabinet/photo7/0533_11.jpg",
       "name": "ペット　指　歯ブラシ",
       "expectedSales": 10,
@@ -1098,8 +1099,14 @@
       "rankingUrls": [],
       "companyUrls": [],
       "freeNote": "",
+      "regInfo": null,
+      "mediaBlocks": [],
       "category": "new",
       "status": "arrived",
+      "rakutenStatus": "r_mrilkjrf",
+      "yahooStatus": "y_mremf1lq",
+      "makeCount": "",
+      "rivalCount": "",
       "rakumart": [
         {
           "text": "2026061714291228-2147",
@@ -1107,12 +1114,7 @@
         }
       ],
       "suppliers": [],
-      "tables": [],
-      "doneDate": "",
-      "rakutenStatus": "r_mrilkjrf",
-      "yahooStatus": "y_mremf1lq",
-      "makeCount": "",
-      "mediaBlocks": []
+      "tables": []
     },
     {
       "date": "2026-06-17",
@@ -2398,7 +2400,7 @@
       "icon": "txt:★"
     }
   ],
-  "_savedAt": 1798167160388,
+  "_savedAt": 1798173055521,
   "rivalCounts": [
     {
       "id": "few",
